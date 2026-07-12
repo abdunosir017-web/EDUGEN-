@@ -1,0 +1,6 @@
+{
+  "name": "EDUGEN Ed-Coin",
+  "description": "Maktab iqtisodiy platformasi - Ed-Coin",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
